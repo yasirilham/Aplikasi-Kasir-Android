@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">Kasier</string>
+    
+    <!-- General -->
+    <string name="ok">OK</string>
+    <string name="cancel">Batal</string>
+    <string name="save">Simpan</string>
+    <string name="delete">Hapus</string>
+    <string name="edit">Edit</string>
+    <string name="add">Tambah</string>
+    <string name="search">Cari</string>
+    <string name="loading">Memuat...</string>
+    <string name="error">Error</string>
+    <string name="success">Berhasil</string>
+    
+    <!-- Login -->
+    <string name="login">Masuk</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="forgot_password">Lupa Password?</string>
+    <string name="demo_account">Akun Demo</string>
+    
+    <!-- Dashboard -->
+    <string name="dashboard">Dashboard</string>
+    <string name="welcome">Selamat Datang</string>
+    <string name="today_overview">Ringkasan Hari Ini</string>
+    <string name="revenue">Pendapatan</string>
+    <string name="transactions">Transaksi</string>
+    <string name="profit">Keuntungan</string>
+    <string name="items_sold">Item Terjual</string>
+    <string name="quick_actions">Menu Utama</string>
+    <string name="recent_transactions">Transaksi Terakhir</string>
+    
+    <!-- Sales -->
+    <string name="sales">Penjualan</string>
+    <string name="pos">POS</string>
+    <string name="cart">Keranjang</string>
+    <string name="subtotal">Subtotal</string>
+    <string name="tax">Pajak</string>
+    <string name="discount">Diskon</string>
+    <string name="total">Total</string>
+    <string name="pay">Bayar</string>
+    <string name="payment_method">Metode Pembayaran</string>
+    <string name="amount_paid">Jumlah Dibayar</string>
+    <string name="change">Kembalian</string>
+    
+    <!-- Products -->
+    <string name="products">Produk</string>
+    <string name="product_name">Nama Produk</string>
+    <string name="category">Kategori</string>
+    <string name="price">Harga</string>
+    <string name="stock">Stok</string>
+    <string name="add_product">Tambah Produk</string>
+    <string name="edit_product">Edit Produk</string>
+    
+    <!-- Reports -->
+    <string name="reports">Laporan</string>
+    <string name="history">Riwayat</string>
+</resources>

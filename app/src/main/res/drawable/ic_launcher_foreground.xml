@@ -1,0 +1,59 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Body of a simple POS terminal -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M30,22h48c3.3,0 6,2.7 6,6v52c0,3.3 -2.7,6 -6,6H30c-3.3,0 -6,-2.7 -6,-6V28c0,-3.3 2.7,-6 6,-6z" />
+
+    <!-- Screen area (same color, lower alpha for depth) -->
+    <path
+        android:fillColor="@android:color/white"
+        android:fillAlpha="0.22"
+        android:pathData="M34,30h40v20H34z" />
+
+    <!-- Screen lines -->
+    <path
+        android:fillColor="@android:color/white"
+        android:fillAlpha="0.55"
+        android:pathData="M38,35h22v2H38z" />
+    <path
+        android:fillColor="@android:color/white"
+        android:fillAlpha="0.55"
+        android:pathData="M38,40h30v2H38z" />
+    <path
+        android:fillColor="@android:color/white"
+        android:fillAlpha="0.55"
+        android:pathData="M38,45h18v2H38z" />
+
+    <!-- Keypad buttons -->
+    <path
+        android:fillColor="@android:color/white"
+        android:fillAlpha="0.9"
+        android:pathData="M36,58h10v8H36z" />
+    <path
+        android:fillColor="@android:color/white"
+        android:fillAlpha="0.9"
+        android:pathData="M50,58h10v8H50z" />
+    <path
+        android:fillColor="@android:color/white"
+        android:fillAlpha="0.9"
+        android:pathData="M64,58h10v8H64z" />
+
+    <path
+        android:fillColor="@android:color/white"
+        android:fillAlpha="0.9"
+        android:pathData="M36,70h10v8H36z" />
+    <path
+        android:fillColor="@android:color/white"
+        android:fillAlpha="0.9"
+        android:pathData="M50,70h10v8H50z" />
+
+    <!-- Confirm button (circle) -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M72,74m-6,0a6,6 0 1,0 12,0a6,6 0 1,0 -12,0" />
+</vector>

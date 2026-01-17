@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "617489005490",
+    "project_id": "aplikasi-umkm-b192b",
+    "storage_bucket": "aplikasi-umkm-b192b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:617489005490:android:6051e2fabbd729c40b82ab",
+        "android_client_info": {
+          "package_name": "com.example.aplikasipos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_10jZe7zIRmN4KH8HF_1O3umx9_oWuUY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
